@@ -1,0 +1,109 @@
+@{
+    ViewData["Title"] = "Assign Roles";
+    var user = ViewBag.User as Motel_DashBoard.Models.Users;
+    var allRoles = ViewBag.AllRoles as List<Motel_DashBoard.Models.Roles>;
+    var userRoleIds = ViewBag.UserRoleIds as List<int>;
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4><i class="fas fa-user-tag me-2"></i>Assign Roles to User</h4>
+                </div>
+                <div class="card-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h5>User Information</h5>
+                            <table class="table table-borderless">
+                                <tr>
+                                    <td><strong>Name:</strong></td>
+                                    <td>@user.Name</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Email:</strong></td>
+                                    <td>@user.Email</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Phone:</strong></td>
+                                    <td>@user.PhoneNumber</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Current Roles</h5>
+                            @if (user.UserRoles != null && user.UserRoles.Any())
+                            {
+                                foreach (var userRole in user.UserRoles)
+                                {
+                                    <span class="badge bg-primary me-2 mb-2">@userRole.Role.RoleName</span>
+                                }
+                            }
+                            else
+                            {
+                                <span class="text-muted">No roles assigned</span>
+                            }
+                        </div>
+                    </div>
+
+                    <form asp-action="AssignRoles" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="id" value="@user.UserID" />
+
+                        <h5>Select Roles</h5>
+                        <p class="text-muted">Check the roles you want to assign to this user:</p>
+
+                        <div class="row">
+                            @foreach (var role in allRoles)
+                            {
+                                var isChecked = userRoleIds != null && userRoleIds.Contains(role.RoleId);
+                                <div class="col-md-4 mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" 
+                                               name="selectedRoles" value="@role.RoleId" 
+                                               id="role_@role.RoleId" @(isChecked ? "checked" : "")>
+                                        <label class="form-check-label" for="role_@role.RoleId">
+                                            <strong>@role.RoleName</strong>
+                                        </label>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                        <div class="mt-4">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-save me-1"></i>Save Changes
+                            </button>
+                            <a asp-action="Index" class="btn btn-secondary">
+                                <i class="fas fa-arrow-left me-1"></i>Back to Users
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Add some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('input[name="selectedRoles"]');
+            
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const label = this.nextElementSibling;
+                    if (this.checked) {
+                        label.style.color = '#0d6efd';
+                        label.style.fontWeight = 'bold';
+                    } else {
+                        label.style.color = '';
+                        label.style.fontWeight = '';
+                    }
+                });
+            });
+        });
+    </script>
+}

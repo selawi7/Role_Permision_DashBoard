@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\services\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\data\\motel_dashboardcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\data\\motel_dashboardcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\controllers\\permissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\controllers\\permissionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|c:\\users\\selawi\\onedrive\\desktop\\motel_dashboard\\motel_dashboard\\motel_dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F180519-950C-430C-8798-09E88CCB5E2A}|Motel_DashBoard\\Motel_DashBoard.csproj|solutionrelative:motel_dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Services\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Services\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Services\\DataSeeder.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Services\\DataSeeder.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAwIkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:42:44.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Motel_DashBoardContext.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Data\\Motel_DashBoardContext.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Data\\Motel_DashBoardContext.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Data\\Motel_DashBoardContext.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Data\\Motel_DashBoardContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADgvxEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:35:21.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwHAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:14:45.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAqwF0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:48:12.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PermissionService.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Services\\PermissionService.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Services\\PermissionService.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Services\\PermissionService.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Services\\PermissionService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:40:23.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAhwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:35:15.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PermissionsController.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\PermissionsController.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Controllers\\PermissionsController.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\PermissionsController.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Controllers\\PermissionsController.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAA6wKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:51:58.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\appsettings.json",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\appsettings.json",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\appsettings.json",
+              "RelativeToolTip": "Motel_DashBoard\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-24T12:45:37.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T11:51:20.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Program.cs",
+              "RelativeDocumentMoniker": "Motel_DashBoard\\Program.cs",
+              "ToolTip": "C:\\Users\\selawi\\OneDrive\\Desktop\\Motel_DashBoard\\Motel_DashBoard\\Motel_DashBoard\\Program.cs",
+              "RelativeToolTip": "Motel_DashBoard\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T12:45:34.497Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

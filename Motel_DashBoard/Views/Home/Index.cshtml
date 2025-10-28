@@ -1,0 +1,201 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container-fluid">
+    <!-- Welcome Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h2 class="card-title">
+                                <i class="fas fa-hotel me-2"></i>Welcome to Motel Dashboard
+                            </h2>
+                            <p class="card-text">
+                                Hello, <strong>@ViewBag.UserName</strong>! 
+                                You are logged in as: <span class="badge bg-light text-dark">@ViewBag.UserRoles</span>
+                            </p>
+                        </div>
+                        <div class="col-md-4 text-end">
+                            <i class="fas fa-user-circle fa-4x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="row mb-4">
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                                Total Rooms
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">25</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-bed fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-success shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-success text-uppercase mb-1">
+                                Active Bookings
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">12</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-calendar-check fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-info shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-info text-uppercase mb-1">
+                                Available Rooms
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">13</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-door-open fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-warning shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-warning text-uppercase mb-1">
+                                Today's Revenue
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">$2,450</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-dollar-sign fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header">
+                    <h5 class="mb-0"><i class="fas fa-bolt me-2"></i>Quick Actions</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        @if (ViewBag.UserPermissions != null && ViewBag.UserPermissions.Contains("Create Bookings"))
+                        {
+                            <div class="col-md-3 mb-3">
+                                <a asp-controller="Bookings" asp-action="Create" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-plus me-2"></i>New Booking
+                                </a>
+                            </div>
+                        }
+                        @if (ViewBag.UserPermissions != null && ViewBag.UserPermissions.Contains("Create Rooms"))
+                        {
+                            <div class="col-md-3 mb-3">
+                                <a asp-controller="Rooms" asp-action="Create" class="btn btn-success btn-lg w-100">
+                                    <i class="fas fa-bed me-2"></i>Add Room
+                                </a>
+                            </div>
+                        }
+                        @if (ViewBag.UserPermissions != null && ViewBag.UserPermissions.Contains("Create Payments"))
+                        {
+                            <div class="col-md-3 mb-3">
+                                <a asp-controller="Payments" asp-action="Create" class="btn btn-info btn-lg w-100">
+                                    <i class="fas fa-credit-card me-2"></i>Record Payment
+                                </a>
+                            </div>
+                        }
+                        @if (ViewBag.UserPermissions != null && ViewBag.UserPermissions.Contains("Generate Reports"))
+                        {
+                            <div class="col-md-3 mb-3">
+                                <a asp-controller="Reports" asp-action="Create" class="btn btn-warning btn-lg w-100">
+                                    <i class="fas fa-chart-bar me-2"></i>Generate Report
+                                </a>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Permissions -->
+    @if (ViewBag.UserPermissions != null)
+    {
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-key me-2"></i>Your Permissions</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            @foreach (var permission in ViewBag.UserPermissions)
+                            {
+                                <div class="col-md-4 col-lg-3 mb-2">
+                                    <span class="badge bg-success me-1">
+                                        <i class="fas fa-check me-1"></i>@permission
+                                    </span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<style>
+    .border-left-primary {
+        border-left: 0.25rem solid #4e73df !important;
+    }
+    .border-left-success {
+        border-left: 0.25rem solid #1cc88a !important;
+    }
+    .border-left-info {
+        border-left: 0.25rem solid #36b9cc !important;
+    }
+    .border-left-warning {
+        border-left: 0.25rem solid #f6c23e !important;
+    }
+    .text-gray-300 {
+        color: #dddfeb !important;
+    }
+    .text-gray-800 {
+        color: #5a5c69 !important;
+    }
+    .text-xs {
+        font-size: 0.7rem;
+    }
+</style>

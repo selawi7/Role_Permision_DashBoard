@@ -1,0 +1,123 @@
+@{
+    ViewData["Title"] = "Assign Permissions";
+    var role = ViewBag.Role as Motel_DashBoard.Models.Roles;
+    var allPermissions = ViewBag.AllPermissions as List<Motel_DashBoard.Models.Permissions>;
+    var rolePermissionIds = ViewBag.RolePermissionIds as List<int>;
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4><i class="fas fa-key me-2"></i>Assign Permissions to Role</h4>
+                </div>
+                <div class="card-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h5>Role Information</h5>
+                            <table class="table table-borderless">
+                                <tr>
+                                    <td><strong>Role Name:</strong></td>
+                                    <td>@role.RoleName</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Role ID:</strong></td>
+                                    <td>@role.RoleId</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Current Permissions</h5>
+                            @if (role.RolePermissions != null && role.RolePermissions.Any())
+                            {
+                                foreach (var rolePermission in role.RolePermissions)
+                                {
+                                    <span class="badge bg-success me-2 mb-2">@rolePermission.Permission.PermissionName</span>
+                                }
+                            }
+                            else
+                            {
+                                <span class="text-muted">No permissions assigned</span>
+                            }
+                        </div>
+                    </div>
+
+                    <form asp-action="AssignPermissions" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="id" value="@role.RoleId" />
+
+                        <h5>Select Permissions</h5>
+                        <p class="text-muted">Check the permissions you want to assign to this role:</p>
+
+                        <div class="row">
+                            @{
+                                var permissionGroups = allPermissions.GroupBy(p => 
+                                {
+                                    if (p.PermissionName.Contains("Users")) return "User Management";
+                                    if (p.PermissionName.Contains("Roles")) return "Role Management";
+                                    if (p.PermissionName.Contains("System") || p.PermissionName.Contains("Manage")) return "System";
+                                    return "Other";
+                                }).OrderBy(g => g.Key);
+                            }
+
+                            @foreach (var group in permissionGroups)
+                            {
+                                <div class="col-12 mb-4">
+                                    <h6 class="text-primary border-bottom pb-2">@group.Key</h6>
+                                    <div class="row">
+                                        @foreach (var permission in group.OrderBy(p => p.PermissionName))
+                                        {
+                                            var isChecked = rolePermissionIds != null && rolePermissionIds.Contains(permission.PermissionID);
+                                            <div class="col-md-4 col-lg-3 mb-2">
+                                                <div class="form-check">
+                                                    <input class="form-check-input" type="checkbox" 
+                                                           name="selectedPermissions" value="@permission.PermissionID" 
+                                                           id="permission_@permission.PermissionID" @(isChecked ? "checked" : "")>
+                                                    <label class="form-check-label" for="permission_@permission.PermissionID">
+                                                        <small>@permission.PermissionName</small>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                        }
+                                    </div>
+                                </div>
+                            }
+                        </div>
+
+                        <div class="mt-4">
+                            <button type="submit" class="btn btn-success">
+                                <i class="fas fa-save me-1"></i>Save Changes
+                            </button>
+                            <a asp-action="ManageRoles" class="btn btn-secondary">
+                                <i class="fas fa-arrow-left me-1"></i>Back to Roles
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Add some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkboxes = document.querySelectorAll('input[name="selectedPermissions"]');
+            
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    const label = this.nextElementSibling;
+                    if (this.checked) {
+                        label.style.color = '#198754';
+                        label.style.fontWeight = 'bold';
+                    } else {
+                        label.style.color = '';
+                        label.style.fontWeight = '';
+                    }
+                });
+            });
+        });
+    </script>
+}

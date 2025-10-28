@@ -1,0 +1,41 @@
+@{
+    ViewData["Title"] = "Access Denied";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card shadow border-danger">
+                <div class="card-header bg-danger text-white text-center">
+                    <h4><i class="fas fa-exclamation-triangle me-2"></i>Access Denied</h4>
+                </div>
+                <div class="card-body text-center p-5">
+                    <i class="fas fa-lock fa-4x text-danger mb-4"></i>
+                    <h5 class="card-title text-danger">Permission Required</h5>
+                    <p class="card-text">
+                        @if (ViewData["Message"] != null)
+                        {
+                            @ViewData["Message"]
+                        }
+                        else
+                        {
+                            <span>You don't have permission to access this resource.</span>
+                        }
+                    </p>
+                    <p class="text-muted">
+                        Please contact your administrator if you believe you should have access to this feature.
+                    </p>
+                    <div class="mt-4">
+                        <a asp-controller="Home" asp-action="Index" class="btn btn-primary me-2">
+                            <i class="fas fa-home me-1"></i>Go to Dashboard
+                        </a>
+                        <a asp-controller="Auth" asp-action="Logout" class="btn btn-outline-secondary">
+                            <i class="fas fa-sign-out-alt me-1"></i>Logout
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
